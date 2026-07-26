@@ -8,7 +8,7 @@ Apogee signs in to a **BookOrbit server** that you host (or have an account on).
 
 ## Common sign-in failures (and fixes)
 
-### "It works in Safari but not in Apogee" — the HTTPS/port footgun
+### "It works in Safari but not in Apogee" — the HTTPS/port hitch
 The most common self-hosting mistake: typing **`https://`** for a server that only speaks
 **plain HTTP** on that port (typical for local and Tailscale setups with no reverse proxy /
 TLS termination). If your server has no TLS certificate, use `http://` with the correct port.
