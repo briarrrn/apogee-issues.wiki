@@ -1,1 +1,16 @@
-Welcome to the apogee-issues wiki!
+# Apogee Wiki
+
+Guides and documentation for **Apogee for BookOrbit** — the iOS client for self-hosted
+BookOrbit libraries (audiobooks, ebooks, comics).
+
+## Pages
+
+- [[Signing in|Signing-in]] — connecting Apogee to your BookOrbit server, and fixing the
+  common sign-in failures (ATS, Tailscale, Local Network permission, Cloudflare Access).
+- [[Reporting a bug|Reporting-a-bug]] — what to include so bugs get fixed fast.
+
+## Other places
+
+- 💬 [Discussions](https://github.com/briarrrn/apogee-issues/discussions) — help, questions, ideas
+- 🐛 [Issues](https://github.com/briarrrn/apogee-issues/issues) — bug reports
+- 🗺️ [Projects](https://github.com/briarrrn/apogee-issues/projects) — public roadmap, including parked features and why
