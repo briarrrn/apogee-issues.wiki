@@ -2,11 +2,14 @@
 
 ## Where to post
 
+- **From the app** (build 236+): More → **Feedback & Bug Reports** opens this repo in
+  Safari — file the bug in [Issues](https://github.com/briarrrn/apogee-issues/issues/new)
+  from there.
 - **Reproducible bug** (you can make it happen again): open an
   [issue](https://github.com/briarrrn/apogee-issues/issues/new).
 - **Not sure it's a bug** / need help figuring it out: start a
   [Q&A discussion](https://github.com/briarrrn/apogee-issues/discussions/categories/q-a).
-  We'll convert it to an issue if it turns out to be one.
+  I'll convert it to an issue if it turns out to be one.
 
 ## What to include
 

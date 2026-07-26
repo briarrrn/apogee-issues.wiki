@@ -1,0 +1,21 @@
+# Importing books
+
+Add books to your BookOrbit library from your iPhone or iPad, straight from the Share Sheet.
+
+## Share to Apogee
+
+Share an EPUB, PDF, or CBZ from Files, Mail, Safari, or anywhere else and choose Apogee. A
+confirm screen shows the real title (tidied up even from a messy filename), author, series,
+and description before anything is imported. Books without a cover get a generated one in the
+app's warm brown and gold.
+
+## Update a book in place
+
+Share a newer copy of a book you already have and Apogee offers to **update it in place** —
+your reading position, highlights, and bookmarks carry over instead of landing on a
+duplicate. Handy for fanfic that updates chapter by chapter.
+
+## Sending books out: CrossPoint
+
+From a book's ••• menu, **Send to CrossPoint** pushes the book to a CrossPoint (XTEINK)
+e-ink reader on the same Wi-Fi. Apogee downloads the book first if needed, then uploads it.
