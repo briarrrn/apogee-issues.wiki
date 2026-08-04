@@ -1,31 +1,48 @@
 # Reporting a bug
 
-## Where to post
+## Let the app fill in the report
 
-- **From the app** (build 236+): More → **Feedback & Bug Reports** opens this repo in
-  Safari — file the bug in [Issues](https://github.com/briarrrn/apogee-issues/issues/new)
-  from there.
-- **Reproducible bug** (you can make it happen again): open an
-  [issue](https://github.com/briarrrn/apogee-issues/issues/new).
-- **Not sure it's a bug** / need help figuring it out: start a
-  [Q&A discussion](https://github.com/briarrrn/apogee-issues/discussions/categories/q-a).
-  I'll convert it to an issue if it turns out to be one.
+Open **More**, tap **Feedback & Bug Reports**, then **File on GitHub**.
 
-## What to include
+The app shows you a short summary of your setup first, and opens the bug form with it
+already filled in. The summary holds your build, your iOS version, your device, whether
+the app's online, how many changes are waiting to sync, and how many files you've
+downloaded. It classifies your server, for example "signed in (https, Tailscale)". It
+never includes your server's name or address.
 
-| Item | Example |
-|---|---|
-| Device & iOS version | iPhone 17 Pro, iOS 27.0 |
-| Server setup | BookOrbit 2.0.1 on a NAS, reached via Tailscale, no reverse proxy |
-| Media type | Audiobook / ebook (EPUB, PDF…) / comic (CBZ…) |
-| Steps to reproduce | 1. Open X 2. Tap Y 3. … |
-| Expected vs actual | "Expected the reader to resume at 42%, it opened at 1%" |
-| Evidence | Screenshot or screen recording |
+Nothing's sent until you tap.
 
-The single most valuable thing is **repro steps** — a bug we can reproduce is a bug we can fix.
+**Share Logs** on that screen saves the app's own log lines from the last fifteen minutes
+as a text file, with your server's host name blanked out. Attach it if I ask for it.
+
+## Then add the part only you know
+
+Please include:
+
+- **What you did.** Step by step, from opening the app.
+- **What you expected.**
+- **What happened instead.**
+- **Which book**, and what kind: audiobook, EPUB, PDF, comic.
+
+Steps I can follow are worth more than everything else combined. A bug I can repeat is a
+bug I can fix.
+
+## Crashes and things that look wrong
+
+Use TestFlight's **Share Beta Feedback**. Take a screenshot, shake the phone or open
+TestFlight, and send it. The screenshot goes with the report, which a GitHub issue can't
+do as easily.
+
+## Not sure it's a bug?
+
+Start a [Q&A discussion](https://github.com/briarrrn/apogee-issues/discussions/categories/q-a).
+I'll open an issue if it turns out to be one.
 
 ## What happens next
 
-Actionable reports are triaged into the (private) development repo. When a fix ships to
-TestFlight, it's **crossposted back here** so you can verify it on your device. Watching this
-repo (👁 Watch → All Activity) gets you notified when your bug's fix lands.
+I copy the report into my private repo and work on it there. That cross-reference is
+invisible to you, so I comment here too: **tracked** when I've picked it up,
+**needs-info** if I'm stuck without more from you.
+
+When the fix reaches TestFlight I'll comment with the build number and close the issue.
+Update in TestFlight, try it, and reopen the issue if it's still there.

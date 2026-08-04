@@ -2,7 +2,7 @@
 
 ## Highlighting
 
-Select text in the ebook or PDF reader and highlight it in five colours and three styles —
+Select text in the ebook or PDF reader and highlight it in five colours and three styles:
 highlight, underline, or strikethrough. Tap an existing highlight to recolour, restyle,
 delete, or attach a note.
 
@@ -13,18 +13,18 @@ For audiobooks, the bookmark button in the player marks the moment, with an opti
 
 ## The Notes tab
 
-More → Notes gathers every highlight, note, and bookmark in one place — including for books
+More → Notes gathers every highlight, note, and bookmark in one place, including for books
 you haven't downloaded, pulled from the server.
 
-- Search across all of it; the search bar docks to the top as you scroll.
+- Search across all of it. The search bar docks to the top as you scroll.
 - Open a book's notes from its page, or from inside the reader (••• menu → Notes) without
   leaving the book.
-- Each entry shows whether it has synced to the server. Anything still local shows an
+- Each entry shows whether it's synced to the server. Anything still local shows an
   unsynced count and a **Sync Now** action.
 - In the reader, a small pill in the chrome shows when your position and notes last saved.
 
 ## Notes survive a re-import
 
-If a book is removed and re-added on the server (getting a new id), Apogee offers to
+If a book's removed and re-added on the server, it gets a new id, and Apogee offers to
 re-attach its notes with a banner. You can also move notes onto a different book by hand
 ("Move notes").
