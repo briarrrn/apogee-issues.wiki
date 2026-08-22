@@ -13,7 +13,8 @@ generated one in the app's warm brown and gold.
 
 Share a newer copy of a book you already have and Apogee offers to **update it in place**.
 Your reading position, highlights, and bookmarks carry over instead of landing on a
-duplicate. Handy for fanfic that updates chapter by chapter.
+duplicate. Handy for fanfic that updates chapter by chapter. If the old copy was downloaded,
+the app drops it and downloads the new file. More on the [[Fanfic]] page.
 
 ## Sending books out: CrossPoint
 
