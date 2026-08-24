@@ -18,7 +18,9 @@ reads, downloads a book first if it needs to, and uploads over Wi-Fi with a prog
 per book. One failed book doesn't stop the rest of the batch.
 
 Each book goes over with a **sleep-screen cover**, so the device shows the book's cover
-while it sleeps.
+while it sleeps. Apogee renders that cover for the device itself: sized for the e-ink
+screen and dithered to its four shades of gray, so it comes out crisp instead of a scaled
+phone image. Books whose cover only lives on the server get one too.
 
 Books already on the device are ticked in the picker, so you can see at a glance what's
 missing.
