@@ -27,6 +27,8 @@ draws with solid buttons, menus and bars instead of glass. That's deliberate.
   highlights.
 - [[Downloads and offline|Downloads-and-offline]]: downloading, auto-download, and what
   works with no connection (nearly everything).
+- [[CrossPoint]]: send books to an XTEINK X4/X3 running CrossPoint firmware, with
+  reading progress synced both ways and Quick Add auto-send.
 - [[Notes and highlights|Notes-and-highlights]]: highlighting, note threads, sync status,
   and how notes survive a re-import.
 

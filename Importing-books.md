@@ -18,6 +18,9 @@ the app drops it and downloads the new file. More on the [[Fanfic]] page.
 
 ## Sending books out: CrossPoint
 
-From a book's ••• menu, **Send to CrossPoint** pushes the book to a CrossPoint (XTEINK)
-e-ink reader on the same Wi-Fi. Apogee downloads the book first if it needs to, then
-uploads it.
+From a book's ••• menu, **Send to CrossPoint** pushes the book to a CrossPoint (XTEINK
+X4/X3) e-ink reader on the same Wi-Fi. Apogee downloads the book first if it needs to,
+then uploads it with a sleep-screen cover and your reading position.
+
+There's much more now: a Send Books picker, the device's own file listing, reading
+progress pulled back to your server, and Quick Add auto-send. See the [[CrossPoint]] page.

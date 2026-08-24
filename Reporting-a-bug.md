@@ -12,6 +12,10 @@ never includes your server's name or address.
 
 Nothing's sent until you tap.
 
+Reading something when it happened? The reader's menu has a round bug button that opens
+the same report with the book and your position already filled in, ready to screenshot
+or file. TestFlight builds only.
+
 **Share Logs** on that screen saves the app's own log lines from the last fifteen minutes
 as a text file, with your server's host name blanked out. Attach it if I ask for it.
 
