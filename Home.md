@@ -14,7 +14,8 @@ draws with solid buttons, menus and bars instead of glass. That's deliberate.
 - [[Importing books|Importing-books]]: add books from the Share Sheet, update a book in
   place, send one to a CrossPoint e-ink reader.
 - [[Fanfic]]: generated covers with the chapter count, updating a fic with new chapters,
-  and Source URL, Fandom and Chapters filled in from the file.
+  Source URL, Fandom and Chapters filled in from the file, and Fanfic Updates: chapter
+  tracking from your AO3 subscriptions.
 
 ## Features
 
